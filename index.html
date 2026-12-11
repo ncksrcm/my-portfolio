@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Nicky Sarucam, a fourth-year BSIT student at Bukidnon State University.">
+    <title>Nicky Sarucam | IT Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">N<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="section-label">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Nicky Sarucam</span></h1>
+
+            <h2>BSIT Student | Aspiring IT Professional</h2>
+
+            <p class="hero-description">
+                A fourth-year Information Technology student interested in
+                software development, database management, and emerging technologies.
+                I enjoy learning new skills and creating solutions through technology.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/ncksrcm" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.facebook.com/share/1EBB3271ez/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/intern-profile.JPG" alt="Nicky Sarucam">
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+
+        <div class="section-heading">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-content">
+            <p>
+                I am a fourth-year Bachelor of Science in Information Technology
+                student at Bukidnon State University with a background in academic
+                software development and various technical projects.
+            </p>
+
+            <p>
+                I have knowledge of web development, database management, system
+                analysis, mobile application development, and basic IT support.
+                I also have experience working with AI-related technologies,
+                conducting research, and testing software applications.
+            </p>
+
+            <p>
+                Aside from academics, I am actively involved in student organizations
+                where I have developed my leadership, teamwork, communication,
+                and organizational skills.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+
+        <div class="section-heading">
+            <p class="section-label">WHAT I CAN DO</p>
+            <h2>My Skills</h2>
+            <p>Technical knowledge and skills I have developed through academic work and experience.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-icon">⌨</div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript, frontend development, and basic backend development.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Programming & Development</h3>
+                <p>Java, mobile application development, and academic software development.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">▤</div>
+                <h3>Database Management</h3>
+                <p>SQL, database design, data management, and Firebase integration.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">✧</div>
+                <h3>AI & Machine Learning</h3>
+                <p>CNN, Model training, and model evaluation.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">✓</div>
+                <h3>Software Testing</h3>
+                <p>Quality assurance, software testing, debugging, and troubleshooting.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">✦</div>
+                <h3>Professional Skills</h3>
+                <p>Teamwork, communication, time management, adaptability, and problem-solving.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+
+        <div class="section-heading">
+            <p class="section-label">MY WORK</p>
+            <h2>Featured Projects</h2>
+            <p>Some of the academic and technical projects I have worked on.</p>
+        </div>
+
+        <div class="project-instructions">
+            <span>Explore my projects</span>
+            <span>Swipe or scroll <span class="arrow">⟷</span></span>
+        </div>
+
+        <div class="project-slider">
+
+            <!-- PROJECT 1 -->
+            <article class="project-card">
+
+                <div class="project-image project-purple">
+                    <span class="project-number">01</span>
+                    <div class="project-symbol">✧</div>
+                    <span class="project-category">AI & MACHINE LEARNING</span>
+                </div>
+
+                <div class="project-content">
+                    <h3>CryingSense</h3>
+
+                    <p>
+                        An AI-trained, real-time audio event system designed to
+                        recognize and classify infant cries into different
+                        categories using a Convolutional Neural Network (CNN).
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>CNN</span>
+                        <span>TensorFlow</span>
+                    </div>
+
+                    <a href="https://github.com/ncksrcm" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2 -->
+            <article class="project-card">
+
+                <div class="project-image project-blue">
+                    <span class="project-number">02</span>
+                    <div class="project-symbol">⌘</div>
+                    <span class="project-category">WEB AND MOBILE APPLICATION DEVELOPMENT</span>
+                </div>
+
+                <div class="project-content">
+                    <h3>Web and Mobile Application Projects</h3>
+
+                    <p>
+    Academic web and mobile application development projects involving
+    website structure, user interface design, responsive layouts,
+    and frontend implementation.
+</p>
+
+<div class="project-tags">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+</div>
+
+                    <a href="https://github.com/ncksrcm" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+            <article class="project-card">
+
+                <div class="project-image project-pink">
+                    <span class="project-number">03</span>
+                    <div class="project-symbol">▤</div>
+                    <span class="project-category">DATABASE & SYSTEMS</span>
+                </div>
+
+                <div class="project-content">
+                    <h3>Database & System Projects</h3>
+
+                    <p>
+                        Academic projects focused on database management,
+                        system analysis, data organization, and software
+                        development.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>SQL</span>
+                        <span>Database</span>
+                        <span>System Analysis</span>
+                        <span>Firebase</span>
+                        <span>ESP32</span>
+                    </div>
+
+                    <a href="https://github.com/ncksrcm" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View on GitHub ↗
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+
+        <div class="section-heading">
+            <p class="section-label">BEYOND ACADEMICS</p>
+            <h2>Leadership & Experience</h2>
+            <p>My involvement in student organizations at Bukidnon State University.</p>
+        </div>
+
+        <div class="experience-list">
+
+            <!-- COT-SBO -->
+            <div class="experience-card">
+
+                <div class="experience-date">2024 – 2025</div>
+
+                <div class="experience-details">
+                    <h3>College of Technologies – Student Body Organization (COT-SBO)</h3>
+
+                    <p class="experience-organization">
+                        Bukidnon State University
+                    </p>
+
+                    <ul class="experience-roles">
+                        <li>
+                            <strong>Vice Governor</strong>
+                            <span> 2024 –  2025</span>
+                        </li>
+
+                        <li>
+                            <strong>Associate Public Relations Officer</strong>
+                            <span> 2024 –  2025</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <!-- MATIGDA YEARBOOK -->
+            <div class="experience-card">
+
+                <div class="experience-date">2026 – 2027</div>
+
+                <div class="experience-details">
+                    <h3>Matigda Yearbook Publication</h3>
+
+                    <p class="experience-organization">
+                        Bukidnon State University
+                    </p>
+
+                    <ul class="experience-roles">
+                        <li>
+                            <strong>Secretary</strong>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+            <!-- CBI -->
+            <div class="experience-card">
+
+                <div class="experience-date">2026 – 2027</div>
+
+                <div class="experience-details">
+                    <h3>Christian Brotherhood International (CBI)</h3>
+
+                    <p class="experience-organization">
+                        Bukidnon State University
+                    </p>
+
+                    <ul class="experience-roles">
+                        <li>
+                            <strong>President</strong>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <p class="section-label">LET'S CONNECT</p>
+            <h2>Get In Touch</h2>
+
+            <p>
+                I am open to internship opportunities and learning experiences.
+                Feel free to contact me.
+            </p>
+        </div>
+
+        <div class="contact-card">
+
+            <div class="contact-item">
+                <span class="contact-icon">✉</span>
+
+                <div>
+                    <h3>Email</h3>
+                    <a href="mailto:ncksrcm@gmail.com">ncksrcm@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">⌘</span>
+
+                <div>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/ncksrcm" target="_blank" rel="noopener noreferrer">
+                        github.com/ncksrcm
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span class="contact-icon">f</span>
+
+                <div>
+                    <h3>Facebook</h3>
+                    <a href="https://www.facebook.com/share/1EBB3271ez/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+                        Nicky Sarucam
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Nicky Sarucam. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
